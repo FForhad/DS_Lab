@@ -1,3 +1,10 @@
+# Extensionless compiled binaries (keep directories and files with extensions)
+*
+!*/
+!*.*
+!Makefile
+!LICENSE
+
 # Prerequisites
 *.d
 
