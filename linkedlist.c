@@ -44,3 +44,14 @@ int main()
     head = one;
     printLinkedlist(head);
 }
+
+
+
+
+
+
+
+
+
+
+
